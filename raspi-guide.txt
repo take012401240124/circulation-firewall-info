@@ -1,0 +1,45 @@
+循環型ファイアウォール（Python版）を Raspberry Pi で試す案内
+
+結論から：ラズパイで試せます。Red Hat は要りません。
+
+■ 必要なもの
+・Raspberry Pi と Raspberry Pi OS
+・Python 3（Raspberry Pi OS に最初から入っています）
+本体は Python の標準の部品だけでできているので、
+追加で何かを入れる必要は、基本的にありません。
+
+■ 試し方（安全な順番です）
+
+1. zip を展開します。
+
+2. まずテストを回します。
+   python3 tests_v53.py
+   （お持ちの版では数字が違うことがあります。
+     tests_v○○.py の、いちばん大きい数字のもので同じです）
+   全部通れば、そのラズパイで土台が動くことが分かります。
+
+3. 次に「見るだけ」で試します。この段階では、
+   システムには何も触りません。
+   python3 circulation_firewall.py learn
+     （いまの通信を覚えて、第1世代を作ります）
+   python3 circulation_firewall.py check
+     （知らない通信を観察室に入れ、繰り返し現れたら取り込みます）
+   python3 circulation_firewall.py status
+   python3 circulation_firewall.py report
+     （状態が HTML レポートで見られます）
+   繰り返し check する代わりに、常駐させることもできます。
+   python3 circulation_firewall.py serve
+
+4. 壁への適用（enforce --apply）は、最後の段階です。
+   管理者権限と nftables が要ります。
+   sudo apt install nftables
+   適用には保険が付いていて、確認がなければ
+   10分で自動でもとに戻ります。
+   慣れるまでは、3 の「見るだけ」で十分に様子が分かります。
+
+■ 補足
+・処理は軽いので、ラズパイでも問題なく回ります。
+・通信の読み取りは /proc の記録を直接読む方式で、
+  特定の Linux ディストリビューションには依存しません。
+・エラーが出たら、その文面をそのまま送ってください。
+  版と環境が分かれば、だいたい追えます。
