@@ -1,1 +1,1 @@
-{"latest_code": 133, "latest_name": "2.23", "notes": "中継TCPの底上げ5件（再送タイマー／書き込み分離／無通信1時間／UDP到達不能の通知／並び替え整理とFIN再送）"}
+{"latest_code": 134, "latest_name": "2.24", "notes": "中継TCPの細部5件（キープアライブ応答／異常終了はRST／SACK穴だけ再送／ECN交渉／IPv6 MSS適正化）"}
