@@ -1,1 +1,11 @@
-{"booth":"https://kakuya.booth.pm/items/9230840","latest_code":196,"latest_name":"2.86","pc_download_url":"https://kakuya.booth.pm/items/9248425","pc_latest_code":11,"pc_latest_name":"0.11","pc_zip_sha256_linux":"519b489ace86dda01209875ea36b434f61ca32f91a9b3fecdb7de35c209a6a73","pc_zip_sha256_macos":"37060e7de4545cf6adfa6bc54303579a353027457813f108c9dc950f3665df44","pc_zip_sha256_windows":"739a95599148d5c5b868f1dcb24ae8b4497b5cb81b5a3538420351bb7fd9ee7b"}
+{
+  "booth": "https://kakuya.booth.pm/items/9230840",
+  "latest_code": 197,
+  "latest_name": "2.87",
+  "pc_download_url": "https://kakuya.booth.pm/items/9248425",
+  "pc_latest_code": 11,
+  "pc_latest_name": "0.11",
+  "pc_zip_sha256_linux": "519b489ace86dda01209875ea36b434f61ca32f91a9b3fecdb7de35c209a6a73",
+  "pc_zip_sha256_macos": "37060e7de4545cf6adfa6bc54303579a353027457813f108c9dc950f3665df44",
+  "pc_zip_sha256_windows": "739a95599148d5c5b868f1dcb24ae8b4497b5cb81b5a3538420351bb7fd9ee7b"
+}
