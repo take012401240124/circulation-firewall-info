@@ -3,9 +3,9 @@
   "latest_code": 198,
   "latest_name": "2.88",
   "pc_download_url": "https://kakuya.booth.pm/items/9248425",
-  "pc_latest_code": 11,
-  "pc_latest_name": "0.11",
-  "pc_zip_sha256_linux": "519b489ace86dda01209875ea36b434f61ca32f91a9b3fecdb7de35c209a6a73",
-  "pc_zip_sha256_macos": "37060e7de4545cf6adfa6bc54303579a353027457813f108c9dc950f3665df44",
-  "pc_zip_sha256_windows": "739a95599148d5c5b868f1dcb24ae8b4497b5cb81b5a3538420351bb7fd9ee7b"
+  "pc_latest_code": 12,
+  "pc_latest_name": "0.12",
+  "pc_zip_sha256_linux": "6cce87a7a15f27ed1f70c25f92a0731dd33af7f0c0e24dbb95e41e8b6458eede",
+  "pc_zip_sha256_macos": "2a14d1acbad0e774ecf676c038ecd97e2ffd396fbc995a24292332c1c816628d",
+  "pc_zip_sha256_windows": "25ffd4eb1884a0458f759db7f3717e06f2e53d41eb59ac870c3c51adfb0f8cf2"
 }
