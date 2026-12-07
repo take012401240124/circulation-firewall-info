@@ -3,10 +3,10 @@
   "latest_code": 204,
   "latest_name": "2.94",
   "pc_download_url": "https://kakuya.booth.pm/items/9248425",
-  "pc_latest_code": 14,
-  "pc_latest_name": "0.14",
-  "pc_zip_sha256_linux": "fdbfc8deebaa307fbb00b86d48ed460f6e630d628e4d1d624e400efc9945ec28",
-  "pc_zip_sha256_macos": "1486d06ac23e88d507b1a722c78e48cadbe16d5aa0ef6c98c3225b51a1cbf52d",
-  "pc_zip_sha256_windows": "cd543d94940281db3e79b386d9fd5d4f7272e2bd4b965f41413503692a2b1d6d",
-  "pc_update_sig": "fCeyumNSAf69f8nV7VI3L6teOfAAzh/dgzE3x/QYKGe+VyQz7dClIP7SOuCY76+DQOx5njj+dGkryS1D1F2fDw=="
+  "pc_latest_code": 15,
+  "pc_latest_name": "0.15",
+  "pc_zip_sha256_linux": "8aff0087cc2cfc310398512555c0235c3802f3004a7aa49758605cd8934972dc",
+  "pc_zip_sha256_macos": "f784b5a24b832b590d2e096702d656da1842d15143f08a5e25970865613c1056",
+  "pc_zip_sha256_windows": "3d2fc9766e5d70a7f28421e54604a39c7fc94bd5f1e4f4b5e551a900cb813902",
+  "pc_update_sig": "chBwSWJwTpdhtv5fZK1wN/PttmkscxX60dvNjUrQyPXmVpMSE5xEEVNsGQFs/94590RZK3UnttuqbOvgKv/dDQ=="
 }
